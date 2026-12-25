@@ -1,0 +1,5 @@
+# Riccardo Masiero – open source projects
+
+- [Linux Retrogame Console](https://masierorick.github.io/linux-retrogame-console-m27-sjgam/) – Linux for the SJGAM M27 handheld console
+- [assistente-rs](https://masierorick.github.io/assistente-rs---Italian-voice-assistant-for-Linux/) – Italian voice assistant for Linux, written in Rust
+- [Cyclist-rs](https://masierorick.github.io/cyclist-rs-racing-bike-simulator-/) – indoor cycling simulator for smart trainers, written in Rust
